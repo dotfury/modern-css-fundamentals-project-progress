@@ -137,3 +137,12 @@ button {
   max-width: 900px;
   margin-inline: auto;
 }
+
+.three-columns {
+  display: grid;
+  gap: 21px;
+
+  @media (width > 720px) {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
