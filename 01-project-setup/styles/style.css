@@ -164,13 +164,24 @@ button {
 }
 
 .course {
-  background: black;
   color: var(--clr-neutral-100);
-  padding: 1rem;
+  padding: 1.5rem;
+  padding-block-start: 85px;
   position: relative;
+  overflow: hidden;
+
+  > img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    z-index: -1;
+    object-fit: cover;
+  }
 }
 
 .course-tag {
+  font-family: var(--ff-accent);
+  font-weight: 700;
   color: var(--clr-neutral-900);
   background-color: var(--clr-accent-300);
   padding: 5px 10px;
