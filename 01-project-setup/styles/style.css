@@ -14,6 +14,7 @@
 }
 
 :root {
+  --clr-sale-400: hsl(3 81% 45%);
   --clr-accent-300: hsl(39 94% 57%);
   --clr-accent-400: hsl(39 100% 41%);
   --clr-neutral-100: hsl(0 0% 100%);
@@ -173,7 +174,7 @@ button {
   align-content: end;
   color: var(--clr-neutral-100);
   padding: 1.5rem;
-  padding-block-start: 85px;
+  padding-block-start: 120px;
   position: relative;
   overflow: hidden;
   isolation: isolate;
@@ -185,6 +186,25 @@ button {
     z-index: -1;
     object-fit: cover;
   }
+}
+
+.course[data-sale="true"] .course-title::after {
+  content: "sale";
+  font-family: var(--ff-accent);
+  background-color: var(--clr-sale-400);
+  position: absolute;
+  left: 0;
+  top: 65px;
+  padding: 2px 5px;
+}
+
+.course[data-featured="true"] .course-title::before {
+  content: "⭐" / "Featured course";
+  position: absolute;
+  top: 0;
+  right: 20px;
+  background-color: var(--clr-neutral-900);
+  padding: 5px;
 }
 
 .course-title {
